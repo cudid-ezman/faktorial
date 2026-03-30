@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kalkulator Faktorial</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Barlow+Condensed:wght@300;600;800&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+
+    <div class="scanline"></div>
+
+    <main class="container">
+
+        <header class="header">
+            <span class="badge">SYS_CALC v1.0</span>
+            <h1 class="title">FAKTORIAL<span class="accent">_</span></h1>
+            <p class="subtitle">Hitung nilai n! menggunakan perulangan iteratif</p>
+        </header>
+
+        <section class="card">
+
+            <div class="input-group">
+                <label for="angka" class="label">// masukkan bilangan bulat non-negatif</label>
+                <div class="input-row">
+                    <span class="prefix">n =</span>
+                    <input type="number" id="angka" class="input" placeholder="0" min="0" max="170" />
+                </div>
+            </div>
+
+            <button id="btnHitung" class="btn" onclick="hitungFaktorial()">
+                <span class="btn-label">HITUNG</span>
+                <span class="btn-arrow">→</span>
+            </button>
+
+            <div id="hasil" class="hasil hidden">
+                <div class="hasil-header">
+                    <span class="hasil-label">// output</span>
+                    <span id="hasilNotasi" class="notasi"></span>
+                </div>
+                <div id="hasilAngka" class="hasil-angka"></div>
+                <div id="prosesPerkalian" class="proses"></div>
+            </div>
+
+            <div id="error" class="error hidden"></div>
+
+        </section>
+
+        <footer class="footer">
+            <span>Algoritma: iterative loop &nbsp;|&nbsp; Range: 0 ≤ n ≤ 170</span>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
